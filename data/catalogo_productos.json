@@ -1,0 +1,215 @@
+{
+  "version": "2025-05",
+  "moneda": "COP",
+  "productos": [
+    {
+      "sku": "BOT-001",
+      "nombre": "Botella reutilizable de acero 750ml",
+      "categoria": "Botellas y termos reutilizables",
+      "precio": 45000,
+      "stock": 132,
+      "descripcion": "Botella de acero inoxidable doble pared, libre de BPA. Conserva bebidas frías 24h y calientes 12h. Tapa hermética con asa de bambú.",
+      "materiales": ["Acero inoxidable 304", "Bambú natural"],
+      "garantia_meses": 12
+    },
+    {
+      "sku": "BOT-002",
+      "nombre": "Termo ecológico 500ml",
+      "categoria": "Botellas y termos reutilizables",
+      "precio": 38000,
+      "stock": 87,
+      "descripcion": "Termo compacto de acero inoxidable con tapa de rosca. Ideal para café o té. Diseño slim para caber en cualquier bolso.",
+      "materiales": ["Acero inoxidable 304"],
+      "garantia_meses": 12
+    },
+    {
+      "sku": "BOL-001",
+      "nombre": "Bolsa de tela orgánica",
+      "categoria": "Bolsas reutilizables",
+      "precio": 18000,
+      "stock": 250,
+      "descripcion": "Bolsa de algodón orgánico certificado GOTS. Soporta hasta 15 kg. Lavable a máquina.",
+      "materiales": ["Algodón orgánico certificado GOTS"],
+      "garantia_meses": 6
+    },
+    {
+      "sku": "BOL-002",
+      "nombre": "Bolsa de silicona reutilizable x3",
+      "categoria": "Bolsas reutilizables",
+      "precio": 32000,
+      "stock": 95,
+      "descripcion": "Set de 3 bolsas de silicona apta para alimentos. Reemplazan bolsas plásticas. Aptas para congelador y microondas.",
+      "materiales": ["Silicona grado alimenticio"],
+      "garantia_meses": 6
+    },
+    {
+      "sku": "CUB-001",
+      "nombre": "Kit de cubiertos de bambú",
+      "categoria": "Cubiertos y utensilios de bambú",
+      "precio": 25000,
+      "stock": 178,
+      "descripcion": "Set portátil con tenedor, cuchillo, cuchara y palillos chinos. Incluye estuche de tela orgánica.",
+      "materiales": ["Bambú natural", "Algodón orgánico"],
+      "garantia_meses": 6
+    },
+    {
+      "sku": "CUB-002",
+      "nombre": "Pitillo reutilizable de acero x4",
+      "categoria": "Cubiertos y utensilios de bambú",
+      "precio": 22000,
+      "stock": 210,
+      "descripcion": "Set de 4 pitillos de acero inoxidable con cepillo de limpieza. Incluye bolsita de algodón.",
+      "materiales": ["Acero inoxidable 304"],
+      "garantia_meses": 12
+    },
+    {
+      "sku": "HIG-001",
+      "nombre": "Cepillo de dientes de bambú x3",
+      "categoria": "Productos de higiene personal",
+      "precio": 24000,
+      "stock": 312,
+      "descripcion": "Set de 3 cepillos de bambú con cerdas suaves de carbón activado. Mango biodegradable.",
+      "materiales": ["Bambú natural", "Cerdas de nylon-castor"],
+      "garantia_meses": 0,
+      "nota_devolucion": "No elegible para devolución por razones de higiene salvo defecto de fábrica."
+    },
+    {
+      "sku": "HIG-002",
+      "nombre": "Shampoo sólido de lavanda",
+      "categoria": "Productos de higiene personal",
+      "precio": 28000,
+      "stock": 64,
+      "descripcion": "Barra de shampoo sólido equivalente a 2 botellas de 250ml. Aroma de lavanda. Sin sulfatos.",
+      "materiales": ["Aceites naturales", "Lavanda orgánica"],
+      "garantia_meses": 0,
+      "nota_devolucion": "No elegible para devolución por razones de higiene salvo defecto de fábrica."
+    },
+    {
+      "sku": "HIG-003",
+      "nombre": "Desodorante natural en barra",
+      "categoria": "Productos de higiene personal",
+      "precio": 32000,
+      "stock": 88,
+      "descripcion": "Desodorante en barra sin aluminio ni parabenos. Fórmula con bicarbonato y aceite de coco.",
+      "materiales": ["Bicarbonato de sodio", "Aceite de coco", "Cera de candelilla"],
+      "garantia_meses": 0,
+      "nota_devolucion": "No elegible para devolución por razones de higiene salvo defecto de fábrica."
+    },
+    {
+      "sku": "HIG-004",
+      "nombre": "Jabón artesanal de coco x5",
+      "categoria": "Productos de higiene personal",
+      "precio": 35000,
+      "stock": 140,
+      "descripcion": "Pack de 5 jabones artesanales de coco. Hechos en frío. Sin químicos agresivos.",
+      "materiales": ["Aceite de coco", "Soda cáustica saponificada"],
+      "garantia_meses": 0,
+      "nota_devolucion": "No elegible para devolución por razones de higiene salvo defecto de fábrica."
+    },
+    {
+      "sku": "COS-001",
+      "nombre": "Protector solar mineral SPF50",
+      "categoria": "Protectores solares y cosméticos naturales",
+      "precio": 48000,
+      "stock": 73,
+      "descripcion": "Protector solar mineral con óxido de zinc no nano. Reef-safe. Resistente al agua 80 minutos.",
+      "materiales": ["Óxido de zinc", "Aceite de jojoba", "Vitamina E"],
+      "garantia_meses": 0,
+      "nota_devolucion": "No elegible por regulación sanitaria salvo defecto o vencimiento incorrecto."
+    },
+    {
+      "sku": "COS-002",
+      "nombre": "Toallas desmaquillantes reutilizables x6",
+      "categoria": "Protectores solares y cosméticos naturales",
+      "precio": 26000,
+      "stock": 165,
+      "descripcion": "Pack de 6 toallas de microfibra ecológica. Reemplazan hasta 1.200 algodones desechables.",
+      "materiales": ["Microfibra de bambú"],
+      "garantia_meses": 6
+    },
+    {
+      "sku": "ALI-001",
+      "nombre": "Aceite de coco orgánico 250ml",
+      "categoria": "Productos perecederos y alimentos",
+      "precio": 22000,
+      "stock": 95,
+      "descripcion": "Aceite de coco virgen extra orgánico, prensado en frío. Apto para cocina y uso cosmético.",
+      "materiales": ["Coco orgánico certificado"],
+      "garantia_meses": 0,
+      "nota_devolucion": "No elegible salvo vencimiento al momento de entrega."
+    },
+    {
+      "sku": "ELE-001",
+      "nombre": "Panel solar portátil 20W",
+      "categoria": "Electrónicos solares y gadgets ecológicos",
+      "precio": 165000,
+      "stock": 32,
+      "descripcion": "Panel solar plegable de 20W con salidas USB. Ideal para camping. Resistente a salpicaduras IP65.",
+      "materiales": ["Silicio monocristalino", "Tela balística"],
+      "garantia_meses": 6
+    },
+    {
+      "sku": "ELE-002",
+      "nombre": "Cargador solar para celular",
+      "categoria": "Electrónicos solares y gadgets ecológicos",
+      "precio": 30000,
+      "stock": 56,
+      "descripcion": "Power bank con panel solar de 10.000 mAh. Carga 2 dispositivos simultáneamente.",
+      "materiales": ["Silicio policristalino", "Polímero de litio"],
+      "garantia_meses": 6
+    },
+    {
+      "sku": "KIT-001",
+      "nombre": "Kit completo zero waste para cocina",
+      "categoria": "Kits y combos",
+      "precio": 210000,
+      "stock": 28,
+      "descripcion": "Kit con bolsas reutilizables, contenedores de vidrio, esponjas de luffa, cepillos de bambú y paños de cera de abeja.",
+      "materiales": ["Vidrio borosilicato", "Bambú", "Luffa natural", "Algodón orgánico"],
+      "garantia_meses": 6
+    },
+    {
+      "sku": "JAR-001",
+      "nombre": "Compostador doméstico 20L",
+      "categoria": "Compostadores y artículos para jardín",
+      "precio": 145000,
+      "stock": 24,
+      "descripcion": "Compostador para interior con sistema anti-olores. Capacidad 20L. Incluye filtro de carbón activado de repuesto.",
+      "materiales": ["Plástico reciclado", "Filtro de carbón activado"],
+      "garantia_meses": 12,
+      "nota_devolucion": "Solo se acepta sin ensamblar; si fue ensamblado, únicamente por defecto de fábrica."
+    },
+    {
+      "sku": "FIL-001",
+      "nombre": "Filtro de agua para grifo EcoFilter",
+      "categoria": "Filtros de agua",
+      "precio": 89000,
+      "stock": 47,
+      "descripcion": "Filtro de carbón activado y zeolita para grifo estándar. Reduce cloro, sedimentos y metales pesados. Duración de 6 meses.",
+      "materiales": ["Carbón activado de coco", "Zeolita natural", "Acero inoxidable"],
+      "garantia_meses": 12,
+      "nota_devolucion": "Sin instalar: 30 días. Una vez instalado aplica garantía de 12 meses por defectos."
+    },
+    {
+      "sku": "HIG-005",
+      "nombre": "Esponja natural de luffa x2",
+      "categoria": "Productos de higiene personal",
+      "precio": 14000,
+      "stock": 180,
+      "descripcion": "Par de esponjas exfoliantes de luffa natural cultivada en Colombia. 100% biodegradables.",
+      "materiales": ["Luffa natural"],
+      "garantia_meses": 0,
+      "nota_devolucion": "No elegible por razones de higiene salvo defecto de fábrica."
+    },
+    {
+      "sku": "BOL-003",
+      "nombre": "Mochila de materiales reciclados",
+      "categoria": "Bolsas reutilizables",
+      "precio": 120000,
+      "stock": 41,
+      "descripcion": "Mochila urbana fabricada con botellas PET recicladas. Capacidad 18L, compartimento para laptop 14\".",
+      "materiales": ["PET reciclado", "Cremalleras YKK"],
+      "garantia_meses": 12
+    }
+  ]
+}
