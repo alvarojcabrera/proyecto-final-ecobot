@@ -92,7 +92,7 @@ El agente toma decisiones autónomas; sin observabilidad, los errores son invisi
 
 ### 2.1 Lo que ya está implementado
 
-**Logs estructurados JSONL** ([src/logger.py](src/logger.py)). Cada evento es una línea JSON en `logs/agent_actions.jsonl`:
+**Logs estructurados JSONL** ([src/logger.py](../src/logger.py)). Cada evento es una línea JSON en `logs/agent_actions.jsonl`:
 
 ```json
 {"ts": "2026-05-12T19:34:21.456789+00:00", "type": "tool_call", "session_id": "sess-a3f7b219", "tool": "verificar_elegibilidad_devolucion", "arguments": {"numero_pedido": "ECO-10003", "producto": "Shampoo sólido", "motivo": "alergia"}, "result_preview": "{\"elegible\": false, \"excepcion_aplicable\": true, ...}", "elapsed_ms": 12.4, "error": null}

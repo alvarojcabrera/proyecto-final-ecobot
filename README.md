@@ -27,7 +27,7 @@ EcoBot es un **agente conversacional** construido con LangChain que:
 | Marco de agente | LangChain | Soporte maduro de tool-calling con Ollama, AgentExecutor con trazas |
 | UI | Streamlit | Componentes nativos de chat + `st.expander` para trazas |
 
-Detalles y comparativas en [fase1_diseno_arquitectura.md](fase1_diseno_arquitectura.md).
+Detalles y comparativas en [fase1_diseno_arquitectura.md](fases/fase1_diseno_arquitectura.md).
 
 ---
 
@@ -86,26 +86,33 @@ Los smoke tests también sirven como documentación viva del comportamiento espe
 ```
 proyecto-final-ecobot/
 ├── README.md                          ← este archivo
-├── fase1_diseno_arquitectura.md       ← decisiones de diseño + justificación
-├── diagrama_flujo.md                  ← diagramas Mermaid (renderiza en GitHub)
-├── fase2_implementacion.md            ← cómo se conecta el código + casos de prueba
-├── fase3_analisis_critico.md          ← ética, seguridad, observabilidad, mejoras
-├── fase4_despliegue.md                ← UI, demo, limitaciones
-│
 ├── requirements.txt
+├── .gitignore
+│
 ├── app.py                             ← UI Streamlit (Fase 4)
 ├── ingest.py                          ← indexa documentos → ChromaDB
 ├── test_smoke.py                      ← smoke test de tools + RAG
 ├── test_agent_flows.py                ← smoke test de 4 flujos del agente
 │
-├── src/                               ← código del agente (Fase 2)
+├── fases/                             ← 📄 documentación textual de las 4 fases
+│   ├── fase1_diseno_arquitectura.md   ← decisiones de diseño + justificación
+│   ├── fase2_implementacion.md        ← cómo se conecta el código + casos de prueba
+│   ├── fase3_analisis_critico.md      ← ética, seguridad, observabilidad, mejoras
+│   ├── fase4_despliegue.md            ← UI, demo, limitaciones
+│   └── diagrama_flujo.md              ← diagramas Mermaid (renderiza en GitHub)
+│
+├── enunciados/                        ← 📋 PDFs originales del curso
+│   ├── Proyecto Final.pdf
+│   └── Taller 2.pdf
+│
+├── src/                               ← 💻 código del agente (Fase 2)
 │   ├── config.py                      ← rutas, modelos, hiperparámetros
 │   ├── logger.py                      ← logging estructurado JSONL
 │   ├── rag.py                         ← cadena de recuperación sobre ChromaDB
 │   ├── tools.py                       ← definición de las 4 herramientas
 │   └── agent.py                       ← inicialización del AgentExecutor
 │
-├── data/                              ← base de conocimiento
+├── data/                              ← 📚 base de conocimiento
 │   ├── politica_devoluciones.json     (reutilizada del Taller 1)
 │   ├── base_datos_pedidos.json        (reutilizada del Taller 1)
 │   ├── faq_ecomarket.md               (nuevo)
@@ -127,13 +134,13 @@ proyecto-final-ecobot/
 | `generar_etiqueta_devolucion(numero_pedido, producto)` | **Guardrail**: sólo procesa devoluciones previamente aprobadas. Emite RMA, URL de etiqueta, instrucciones. | Simulación in-memory |
 | `consultar_base_conocimiento(pregunta)` | Búsqueda semántica en ChromaDB. Devuelve chunks con fuente y score. | 4 documentos indexados |
 
-Diseño detallado en [fase1_diseno_arquitectura.md](fase1_diseno_arquitectura.md). Implementación en [src/tools.py](src/tools.py).
+Diseño detallado en [fase1_diseno_arquitectura.md](fases/fase1_diseno_arquitectura.md). Implementación en [src/tools.py](src/tools.py).
 
 ---
 
 ## Casos de prueba
 
-Los 10 prompts del set de evaluación están documentados en la sección 5 de [fase2_implementacion.md](fase2_implementacion.md). Cubren:
+Los 10 prompts del set de evaluación están documentados en la sección 5 de [fase2_implementacion.md](fases/fase2_implementacion.md). Cubren:
 
 - Tool simple (consulta de pedido).
 - Tools encadenadas (devolución end-to-end).
@@ -151,10 +158,10 @@ Los 7 más representativos están como botones en la sidebar de la app.
 
 | Rubrica | Dónde se evidencia |
 |---|---|
-| **1. Diseño y herramientas (1 pt)** | [fase1_diseno_arquitectura.md](fase1_diseno_arquitectura.md) + [diagrama_flujo.md](diagrama_flujo.md) |
-| **2. Implementación de agente y conexión (2 pt)** | [src/](src/) + [fase2_implementacion.md](fase2_implementacion.md). Manejo robusto de éxito/error en cada tool. |
-| **3. Análisis crítico (1 pt)** | [fase3_analisis_critico.md](fase3_analisis_critico.md) — 6 escenarios de riesgo con mitigaciones, propuesta de observabilidad con Prometheus/Grafana, 5 propuestas de mejora. |
-| **4. Despliegue funcional (1 pt)** | [app.py](app.py) + [fase4_despliegue.md](fase4_despliegue.md). Streamlit con chat, sidebar, trazas plegables y prompts de prueba. |
+| **1. Diseño y herramientas (1 pt)** | [fase1_diseno_arquitectura.md](fases/fase1_diseno_arquitectura.md) + [diagrama_flujo.md](fases/diagrama_flujo.md) |
+| **2. Implementación de agente y conexión (2 pt)** | [src/](src/) + [fase2_implementacion.md](fases/fase2_implementacion.md). Manejo robusto de éxito/error en cada tool. |
+| **3. Análisis crítico (1 pt)** | [fase3_analisis_critico.md](fases/fase3_analisis_critico.md) — 6 escenarios de riesgo con mitigaciones, propuesta de observabilidad con Prometheus/Grafana, 5 propuestas de mejora. |
+| **4. Despliegue funcional (1 pt)** | [app.py](app.py) + [fase4_despliegue.md](fases/fase4_despliegue.md). Streamlit con chat, sidebar, trazas plegables y prompts de prueba. |
 
 ---
 
@@ -173,7 +180,7 @@ jq 'select(.session_id == "sess-XXXXXX")' logs/agent_actions.jsonl
 jq 'select(.error != null)' logs/agent_actions.jsonl
 ```
 
-Propuesta de stack productivo (Prometheus + Loki + Jaeger + Grafana) en [fase3_analisis_critico.md](fase3_analisis_critico.md).
+Propuesta de stack productivo (Prometheus + Loki + Jaeger + Grafana) en [fase3_analisis_critico.md](fases/fase3_analisis_critico.md).
 
 ---
 

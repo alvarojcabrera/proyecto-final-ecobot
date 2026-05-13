@@ -45,7 +45,7 @@ Proyecto Final/
 
 ## 2. Definición de las tools como funciones
 
-Las cuatro tools están en [src/tools.py](src/tools.py) y se exponen al agente con el decorador `@tool` de LangChain. Este decorador toma el docstring y la firma para construir automáticamente el schema JSON que recibirá el LLM (función + parámetros + descripción).
+Las cuatro tools están en [src/tools.py](../src/tools.py) y se exponen al agente con el decorador `@tool` de LangChain. Este decorador toma el docstring y la firma para construir automáticamente el schema JSON que recibirá el LLM (función + parámetros + descripción).
 
 ### Patrón común de cada tool
 
@@ -124,7 +124,7 @@ Delegada a `src.rag.buscar_en_kb`:
 
 ## 3. Inicialización del agente
 
-[src/agent.py](src/agent.py) hace tres cosas:
+[src/agent.py](../src/agent.py) hace tres cosas:
 
 1. **Cargar el LLM** con `ChatOllama(model="qwen3.5:9b", temperature=0.2)`. Temperatura baja para que la selección de tools sea determinista.
 2. **Componer el prompt** con `ChatPromptTemplate.from_messages([system, history, human, agent_scratchpad])`. El `agent_scratchpad` es donde LangChain inyecta los tool calls y observaciones en cada iteración.
@@ -159,7 +159,7 @@ Delegada a `src.rag.buscar_en_kb`:
 }
 ```
 
-La UI ([app.py](app.py)) renderiza:
+La UI ([app.py](../app.py)) renderiza:
 - `output` en la burbuja del chat.
 - `intermediate_steps` en un `st.expander` mostrando, por cada paso, el nombre de la tool, los argumentos (JSON pretty-printed) y un preview de la observación. Esto es clave para la sustentación: el evaluador ve **cómo razonó** el agente.
 

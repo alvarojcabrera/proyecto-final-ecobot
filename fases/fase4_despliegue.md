@@ -24,7 +24,7 @@ Adicionalmente, Streamlit tiene mejor soporte de **sidebar persistente** para lo
 
 ## 2. Implementación de la Interfaz
 
-[app.py](app.py) — 100 líneas, sin dependencias adicionales más allá de Streamlit y los módulos del proyecto. Tres bloques:
+[app.py](../app.py) — 100 líneas, sin dependencias adicionales más allá de Streamlit y los módulos del proyecto. Tres bloques:
 
 ### 2.1 Configuración y estado
 
